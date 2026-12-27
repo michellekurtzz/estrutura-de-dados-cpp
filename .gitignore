@@ -1,0 +1,22 @@
+# Executáveis e artefatos de compilação
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.out
+
+# Executáveis sem extensão gerados pelos comandos do README
+/controle
+/exercicio
+
+# Diretórios de compilação na raiz
+/build/
+/cmake-build-*/
+
+# Arquivos temporários do sistema operacional
+.DS_Store
+Thumbs.db
